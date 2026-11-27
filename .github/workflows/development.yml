@@ -5,7 +5,7 @@ on:
     branches-ignore:
       - 'l10n_main'
     types: [opened, reopened]
-  #push:
+  push:
     #branches-ignore:
       #- 'l10n_main'
   workflow_dispatch:
@@ -19,7 +19,7 @@ jobs:
           - platform: 2
             platform_name: ios
     
-    runs-on: J316sAP
+    runs-on: macos-latest
     steps:
       - name: Remove work folders
         run: |

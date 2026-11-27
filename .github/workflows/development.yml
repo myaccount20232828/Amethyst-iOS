@@ -5,9 +5,9 @@ on:
     branches-ignore:
       - 'l10n_main'
     types: [opened, reopened]
-  push:
-    branches-ignore:
-      - 'l10n_main'
+  #push:
+    #branches-ignore:
+      #- 'l10n_main'
   workflow_dispatch:
 
 jobs:
